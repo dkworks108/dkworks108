@@ -215,13 +215,6 @@ A three-degree-of-freedom robotic manipulator with a parallel gripper.
 
 ---
 
-## 🏆 Achievements
-
-- 🥈 2nd Runner-Up — Zephire 2024 Code Craft.
-- 📜 Python Learning Certificate — IPS College, Jaipur.
-
----
-
 ## 🤝 Connect With Me
 
 <p align="left">
